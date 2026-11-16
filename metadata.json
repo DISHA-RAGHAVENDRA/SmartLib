@@ -1,0 +1,10 @@
+{
+  "name": "SmartLib: AI-Powered Library Management System",
+  "description": "AI-powered library management system with smart recommendations, QR code scanner, reservation queues, gamification streaks, and analytics.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
